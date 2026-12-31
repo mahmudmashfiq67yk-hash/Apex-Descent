@@ -1,0 +1,6 @@
+{
+  "name": "Apex Descent",
+  "description": "3D downhill car racing game with PBR lighting, customizable vehicles, nitro boosts, destructible track props, touch controls, and per-track leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
